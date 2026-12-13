@@ -510,7 +510,7 @@ $('home').addEventListener('click',()=>{
  setTimeout(()=>$('enter').focus({preventScroll:true}),700);
 });
 $('enter').addEventListener('click',()=>{B.classList.remove('m-intro');setTimeout(peek,600);B.classList.add('hint');setTimeout(()=>B.classList.remove('hint'),4500);try{history.replaceState(null,'','#building')}catch(e){};setTimeout(()=>pins[0].focus({preventScroll:true}),700)});
-function peek(){const st=$('stage'),mx=st.scrollWidth-st.clientWidth;if(mx<20||matchMedia('(prefers-reduced-motion: reduce)').matches)return;const c=st.scrollLeft;st.scrollTo({left:0,behavior:'smooth'});setTimeout(()=>st.scrollTo({left:mx,behavior:'smooth'}),1400);setTimeout(()=>st.scrollTo({left:c,behavior:'smooth'}),3000)}
+function peek(){const st=$('stage'),mx=st.scrollWidth-st.clientWidth;if(mx<20||matchMedia('(prefers-reduced-motion: reduce)').matches)return;const c=st.scrollLeft;const legs=[[c,0,2200],[0,0,350],[0,mx,3600],[mx,mx,350],[mx,c,2200]];let i=0,t0=null,stop=false;const halt=()=>{stop=true};st.addEventListener('touchstart',halt,{once:true,passive:true});st.addEventListener('wheel',halt,{once:true,passive:true});const ease=t=>-(Math.cos(Math.PI*t)-1)/2;function f(ts){if(stop)return;if(t0===null)t0=ts;const [a,b,d]=legs[i];const t=Math.min(1,(ts-t0)/d);st.scrollLeft=a+(b-a)*ease(t);if(t>=1){i++;t0=null;if(i>=legs.length)return}requestAnimationFrame(f)}requestAnimationFrame(f)}
 function setLayer(d){if(B.classList.contains('m-zone'))return;card.classList.remove('show');Z=d?DZ:PZ;B.classList.toggle('lp',!d);$('lD').setAttribute('aria-pressed',d);$('lP').setAttribute('aria-pressed',!d);build();place();if(B.classList.contains('conn'))return;try{history.replaceState(null,'','#'+(d?'districts':'building'))}catch(e){}}
 $('lD').addEventListener('click',()=>setLayer(true));$('lP').addEventListener('click',()=>setLayer(false));
 function setView(v){inside=v;B.classList.toggle('inside',v);$('vFac').setAttribute('aria-pressed',!v);$('vIn').setAttribute('aria-pressed',v);place()}
@@ -558,7 +558,7 @@ h1,h2,h3{font-family:'Montserrat',Arial,sans-serif;font-weight:600;letter-spacin
 .keep2 b{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
 .keep2 li:last-child b{color:var(--teal)}
 .keep2 span{display:block;font-size:13.5px;color:rgba(243,247,244,.88);margin-top:4px;line-height:1.4}
-@media(max-width:900px){.seg .ln{display:none}.seg .sh{display:inline}.vseg{display:none}}
+@media(max-width:900px){.seg .ln{display:none}.seg .sh{display:inline}}
 @media(max-width:700px){
  #top{gap:8px}
  #home{gap:7px}
@@ -566,14 +566,30 @@ h1,h2,h3{font-family:'Montserrat',Arial,sans-serif;font-weight:600;letter-spacin
  #home .vw{display:none}
  #home .vwi{display:block;height:12px}
  #acts{gap:6px}
- #acts .seg:not(.vseg){position:fixed;left:50%;top:max(70px,calc(env(safe-area-inset-top) + 62px));transform:translateX(-50%)}
+ #acts .seg{position:fixed;top:max(66px,calc(env(safe-area-inset-top) + 58px))}
+ #acts .seg:not(.vseg){left:12px}
+ #acts .vseg{right:12px}
  body.m-intro #acts .seg,body.m-zone #acts .seg{display:none}
- .seg button{padding:0 16px;min-height:34px}
- .tbtn{min-height:40px;padding:8px 11px}
+ .seg button{padding:0 12px;min-height:30px;font-size:12.5px}
+ .tbtn{min-height:36px;padding:6px 10px}
  .keep2{grid-template-columns:1fr}
  #intro h1{font-size:34px}
 }
 @media(max-width:700px){#intro p.t{font-size:15.5px;margin-top:12px}.keep2{margin-top:14px}.keep2 span{font-size:13px}#intro .go{margin-top:18px}}
+
+/* smaller controls */
+.tbtn{min-height:36px;padding:6px 14px;font-size:13px;gap:7px}
+.tbtn svg{width:15px;height:15px}
+.seg{padding:3px}
+.seg button{min-height:30px;padding:0 12px;font-size:13px}
+#home .scas{height:19px}#home .vw{height:10px}
+/* smaller building markers */
+.pin b{padding:4px 10px 4px 7px;font-size:12px;gap:6px}
+.pin b i{width:7px;height:7px}
+.pin.dz b{font-size:11px}
+.pin span{height:16px}
+.pin em{width:8px;height:8px;box-shadow:0 0 0 4px rgba(255,255,255,.2),0 0 14px 4px var(--c);transform:translateY(4px)}
+@media(max-width:700px){.pin b{font-size:11.5px;padding:4px 9px 4px 7px}.pin.dz b{font-size:10.5px}.pin span{height:12px}}
 
 </style>
 </body>
