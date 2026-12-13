@@ -8,16 +8,16 @@
 <link rel="artifact-thumbnail" href="img/thumb.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap" rel="stylesheet">
 <style>
 /* IDEA: the building is the map. Facade (or cutaway) fills one screen; each lit zone is a door. Click → zoom in → inside photo + glass panel.
    The model: night facade, threads from the heart to every zone, and the model in a panel. */
-:root{color-scheme:dark;--ink:#f3f7f4;--mut:rgba(243,247,244,.72);--bg:#0b0c10;--glass:rgba(10,12,16,.55);--line:rgba(255,255,255,.16);--teal:#29BE9C;--com:#8DBF2E;--med:#EF6A52;--edu:#5B86F0;--sup:#EDAA45;--cap:#A07CF2;--int:#2CC3D6;--spc:#E6CFA6}
+:root{color-scheme:dark;--ink:#f3f7f4;--mut:rgba(243,247,244,.72);--bg:#0b0c10;--glass:rgba(10,12,16,.55);--line:rgba(255,255,255,.16);--teal:#29BE9C;--com:#8DBF2E;--med:#EF6A52;--edu:#5B86F0;--sup:#EDAA45;--cap:#A07CF2;--int:#2CC3D6;--spc:#E6CFA6;--d1:#E3A79B;--d2:#EBC8B1;--d3:#A9C0CF;--d4:#C2C79F;--d5:#E1DAD2}
 *{box-sizing:border-box;min-width:0}
-html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:16px/1.55 'Nunito Sans',Arial,sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:15px/1.55 'Montserrat',Arial,sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent}
 button{font:inherit;color:inherit}
 :focus-visible{outline:2px solid #fff;outline-offset:2px}
-h1,h2,h3{font-family:'Chakra Petch',Georgia,sans-serif;font-weight:600;margin:0;line-height:1.04}
+h1,h2,h3{font-family:'Montserrat',Georgia,sans-serif;font-weight:600;margin:0;line-height:1.04}
 .glass{background:var(--glass);-webkit-backdrop-filter:blur(22px) saturate(1.2);backdrop-filter:blur(22px) saturate(1.2);border:1px solid var(--line);box-shadow:0 24px 70px rgba(0,0,0,.4)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -55,7 +55,7 @@ body.conn #arcs{opacity:1}
 
 <style>
 .pin{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center;padding:0;border:0;background:none;cursor:pointer;transition:opacity .4s,left 1s cubic-bezier(.6,0,.2,1),top 1s cubic-bezier(.6,0,.2,1)}
-.pin b{display:flex;align-items:center;gap:8px;padding:7px 14px 7px 10px;border-radius:999px;background:rgba(8,10,14,.6);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.24);font:600 15px/1.2 'Chakra Petch',sans-serif;white-space:nowrap;transition:border-color .25s,background .25s,transform .25s}
+.pin b{display:flex;align-items:center;gap:8px;padding:7px 14px 7px 10px;border-radius:999px;background:rgba(8,10,14,.6);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.24);font:600 15px/1.2 'Montserrat',sans-serif;white-space:nowrap;transition:border-color .25s,background .25s,transform .25s}
 .pin b i{width:9px;height:9px;border-radius:50%;background:var(--c);flex:none}
 .pin span{width:1px;height:24px;background:linear-gradient(rgba(255,255,255,.8),rgba(255,255,255,0))}
 .pin em{width:10px;height:10px;border-radius:50%;background:#fff;box-shadow:0 0 0 5px rgba(255,255,255,.2),0 0 18px 5px var(--c);transform:translateY(5px)}
@@ -69,18 +69,18 @@ body.m-intro .pin,body.m-zone .pin{opacity:0;pointer-events:none}
 #top{position:fixed;left:0;right:0;top:0;z-index:20;display:flex;align-items:center;gap:14px;padding:14px clamp(14px,3vw,36px);padding-top:max(14px,env(safe-area-inset-top));pointer-events:none}
 #top>*{pointer-events:auto}
 #home{display:flex;align-items:center;gap:10px;background:none;border:0;padding:6px 2px;cursor:pointer;flex:none}
-#home b{font:700 18px 'Chakra Petch',sans-serif;letter-spacing:.08em}
+#home b{font:700 18px 'Montserrat',sans-serif;letter-spacing:.08em}
 #home .x{color:var(--mut)}
 #home img{height:13px;width:auto}
 #crumb{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mut);white-space:nowrap;overflow:hidden}
 #crumb i{width:8px;height:8px;border-radius:50%;background:#fff;flex:none}
 #crumb b{color:var(--ink);font-weight:700}
 #acts{margin-left:auto;display:flex;gap:8px;align-items:center}
-.tbtn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.26);background:rgba(8,10,14,.5);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);font:700 14px 'Nunito Sans',sans-serif;cursor:pointer;white-space:nowrap;transition:background .25s,color .25s}
+.tbtn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.26);background:rgba(8,10,14,.5);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);font:700 14px 'Montserrat',sans-serif;cursor:pointer;white-space:nowrap;transition:background .25s,color .25s}
 .tbtn:hover{background:rgba(255,255,255,.14)}
 .tbtn[aria-pressed=true]{background:var(--ink);color:#0b0c10;border-color:var(--ink)}
 .seg{display:inline-flex;padding:4px;border-radius:999px;border:1px solid rgba(255,255,255,.26);background:rgba(8,10,14,.5);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
-.seg button{min-height:36px;padding:0 14px;border-radius:999px;border:0;background:none;font:700 14px 'Nunito Sans',sans-serif;cursor:pointer;color:var(--mut)}
+.seg button{min-height:36px;padding:0 14px;border-radius:999px;border:0;background:none;font:700 14px 'Montserrat',sans-serif;cursor:pointer;color:var(--mut)}
 .seg button[aria-pressed=true]{background:var(--ink);color:#0b0c10}
 #bClose{display:none}
 body.m-zone #bClose{display:inline-flex}
@@ -88,10 +88,11 @@ body.m-zone .seg,body.m-zone #bConn,body.m-intro #acts,body.m-intro #crumb{displ
 @media(max-width:700px){#home img{height:10px}#crumb,.tbtn .lbl{display:none}.tbtn{padding:8px 12px}.seg button{padding:0 10px}}
 </style>
 <header id="top">
-<button id="home" aria-label="SCAS Spaces and VentureWeavers: back to the whole building"><b>SCAS</b><span class="x">×</span><img src="img/vw-logo.svg" alt="VentureWeavers"></button>
+<button id="home" aria-label="SCAS Spaces and VentureWeavers: back to the start"><img class="scas" src="img/scas/scas-logo-light.png" alt="SCAS Spaces"><span class="x">×</span><img class="vw" src="img/vw-logo-color.svg" alt="VentureWeavers"><img class="vwi" src="img/vw-icon.svg" alt="VentureWeavers"></button>
 <div id="crumb"><span>The building</span></div>
 <div id="acts">
-<div class="seg" role="group" aria-label="View"><button id="vFac" aria-pressed="true">Facade</button><button id="vIn" aria-pressed="false">Inside</button></div>
+<div class="seg" role="group" aria-label="Show"><button id="lP" aria-pressed="true"><span class="ln">Community pillars</span><span class="sh">Pillars</span></button><button id="lD" aria-pressed="false"><span class="ln">SCAS districts</span><span class="sh">Districts</span></button></div>
+<div class="seg vseg" role="group" aria-label="View"><button id="vFac" aria-pressed="true">Facade</button><button id="vIn" aria-pressed="false">Inside</button></div>
 <button class="tbtn" id="bConn" aria-pressed="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="5" cy="17" r="2.2"/><circle cx="19" cy="17" r="2.2"/><circle cx="12" cy="6" r="2.2"/><path d="M6.7 15.4 10.6 7.8M13.4 7.8l3.9 7.6M7.2 17h9.6"/></svg><span class="lbl">The model</span></button>
 <button class="tbtn" id="bClose"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="lbl">Back to the building</span></button>
 </div>
@@ -112,7 +113,7 @@ body.m-zone .seg,body.m-zone #bConn,body.m-intro #acts,body.m-intro #crumb{displ
 <style>
 #dock{position:fixed;left:50%;bottom:max(18px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:12;display:flex;gap:4px;padding:6px;border-radius:999px;max-width:calc(100vw - 24px);overflow-x:auto;scrollbar-width:none;transition:opacity .4s,transform .4s}
 #dock::-webkit-scrollbar{display:none}
-#dock button{flex:none;display:flex;align-items:center;gap:8px;min-height:42px;padding:8px 14px;border-radius:999px;border:0;background:transparent;cursor:pointer;font:700 14px 'Nunito Sans',sans-serif;white-space:nowrap;transition:background .2s}
+#dock button{flex:none;display:flex;align-items:center;gap:8px;min-height:42px;padding:8px 14px;border-radius:999px;border:0;background:transparent;cursor:pointer;font:700 14px 'Montserrat',sans-serif;white-space:nowrap;transition:background .2s}
 #dock button i{width:9px;height:9px;border-radius:50%;background:var(--c)}
 #dock button:hover{background:rgba(255,255,255,.14)}
 body.m-intro #dock{opacity:0;pointer-events:none;transform:translate(-50%,20px)}
@@ -137,12 +138,12 @@ body.m-zone #panel{opacity:1;visibility:visible;transform:none;transition-delay:
 .eb{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:800;color:var(--c);margin:0 0 10px}
 .eb i{width:20px;height:2px;border-radius:2px;background:var(--c)}
 #panel h2{font-size:clamp(32px,3.2vw,46px)}
-#panel h2 small{display:block;font:600 16px/1.3 'Nunito Sans',sans-serif;color:var(--mut);margin-top:8px}
+#panel h2 small{display:block;font:600 16px/1.3 'Montserrat',sans-serif;color:var(--mut);margin-top:8px}
 .lead{font-size:16.5px;color:rgba(243,247,244,.92);margin:14px 0 0}
-#panel h4,#conn h4{font:800 14px 'Nunito Sans',sans-serif;color:var(--c);margin:22px 0 8px}
+#panel h4,#conn h4{font:800 14px 'Montserrat',sans-serif;color:var(--c);margin:22px 0 8px}
 .items{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 18px}
 .items li{border-top:1px solid rgba(255,255,255,.18);padding-top:9px}
-.items b{display:block;font:600 15px/1.3 'Chakra Petch',sans-serif}
+.items b{display:block;font:600 15px/1.3 'Montserrat',sans-serif}
 .items span{display:block;font-size:14px;color:var(--mut);margin-top:3px}
 .ticks{list-style:none;margin:0;padding:0;display:grid;gap:7px}
 .ticks li{display:grid;grid-template-columns:14px 1fr;gap:10px;font-size:15px;color:rgba(243,247,244,.9)}
@@ -156,7 +157,7 @@ body.m-zone #panel{opacity:1;visibility:visible;transform:none;transition-delay:
 .pf .cnt{font-size:14px;font-weight:700;color:var(--mut);white-space:nowrap}
 .ibtn{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.04);display:grid;place-items:center;cursor:pointer}
 .ibtn:hover{background:rgba(255,255,255,.14)}
-.nx{margin-left:auto;display:inline-flex;align-items:center;gap:10px;min-height:44px;max-width:70%;padding:6px 12px 6px 16px;border-radius:999px;border:0;background:var(--ink);color:#0b0c10;font:700 14px/1.2 'Nunito Sans',sans-serif;cursor:pointer;text-align:left}
+.nx{margin-left:auto;display:inline-flex;align-items:center;gap:10px;min-height:44px;max-width:70%;padding:6px 12px 6px 16px;border-radius:999px;border:0;background:var(--ink);color:#0b0c10;font:700 14px/1.2 'Montserrat',sans-serif;cursor:pointer;text-align:left}
 .nx span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .nx small{display:block;font-size:12px;opacity:.65}
 
@@ -170,8 +171,8 @@ body.m-zone #panel{opacity:1;visibility:visible;transform:none;transition-delay:
 .chips span{padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);font-size:14px;font-weight:700}
 .acts{list-style:none;margin:0;padding:0;display:grid;gap:12px}
 .acts li{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start;padding-top:12px;border-top:1px solid rgba(255,255,255,.14)}
-.acts li i{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font:700 14px 'Chakra Petch',sans-serif;font-style:normal;background:color-mix(in srgb,var(--c) 22%,transparent);color:var(--c)}
-.acts b{display:block;font:600 16px/1.3 'Chakra Petch',sans-serif}
+.acts li i{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font:700 14px 'Montserrat',sans-serif;font-style:normal;background:color-mix(in srgb,var(--c) 22%,transparent);color:var(--c)}
+.acts b{display:block;font:600 16px/1.3 'Montserrat',sans-serif}
 .acts span{display:block;font-size:14.5px;color:var(--mut);margin-top:3px}
 .shots{display:grid;gap:14px;margin-top:18px}
 .shots button{display:block;width:100%;padding:0;border:1px solid rgba(255,255,255,.16);border-radius:14px;overflow:hidden;background:#0b0c10;cursor:zoom-in;text-align:left}
@@ -207,7 +208,7 @@ body.m-zone #ztag{opacity:1;transition-delay:1s}
 body.conn:not(.m-zone) #conn{opacity:1;visibility:visible;transform:none}
 #conn .tabs{display:flex;gap:6px;padding:18px 22px 4px;overflow-x:auto;scrollbar-width:none;flex:none}
 #conn .tabs::-webkit-scrollbar{display:none}
-.tabs button{flex:none;min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:transparent;font:700 14px 'Nunito Sans',sans-serif;color:var(--mut);cursor:pointer}
+.tabs button{flex:none;min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:transparent;font:700 14px 'Montserrat',sans-serif;color:var(--mut);cursor:pointer}
 .tabs button:hover{color:var(--ink)}
 .tabs button[aria-selected=true]{background:var(--teal);border-color:var(--teal);color:#0b0c10}
 #conn .pg{padding:16px 22px 22px;overflow:auto;overscroll-behavior:contain;flex:1}
@@ -215,12 +216,12 @@ body.conn:not(.m-zone) #conn{opacity:1;visibility:visible;transform:none}
 #conn p.b{margin:0;font-size:15px}
 .ring{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:8px}
 .ring div{padding:10px 6px;border-radius:12px;text-align:center;background:rgba(255,255,255,.05);border-top:3px solid var(--c);font-size:13px;font-weight:700;line-height:1.25}
-.core{margin-top:16px;padding:14px;border-radius:14px;text-align:center;background:rgba(141,191,46,.18);border:1px solid rgba(141,191,46,.6);font:600 18px 'Chakra Petch',sans-serif}
-.core small{display:block;font:600 13px 'Nunito Sans',sans-serif;color:var(--mut)}
+.core{margin-top:16px;padding:14px;border-radius:14px;text-align:center;background:rgba(141,191,46,.18);border:1px solid rgba(141,191,46,.6);font:600 18px 'Montserrat',sans-serif}
+.core small{display:block;font:600 13px 'Montserrat',sans-serif;color:var(--mut)}
 .steps{list-style:none;margin:0;padding:0;counter-reset:s;display:grid;gap:10px}
 .steps li{display:grid;grid-template-columns:36px 1fr;gap:12px;align-items:start}
-.steps li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--teal);color:#0b0c10;font:700 17px 'Chakra Petch',sans-serif}
-.steps b{display:block;font:600 16px 'Chakra Petch',sans-serif}
+.steps li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--teal);color:#0b0c10;font:700 17px 'Montserrat',sans-serif}
+.steps b{display:block;font:600 16px 'Montserrat',sans-serif}
 .steps span{font-size:14px;color:var(--mut)}
 .cta{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;background:var(--teal);color:#0b0c10;font-weight:800;text-decoration:none;margin-top:16px}
 .fine{font-size:13px;color:var(--mut);margin:12px 0 0}
@@ -241,23 +242,24 @@ body:not(.m-intro) #intro{opacity:0;visibility:hidden;pointer-events:none}
 #intro h1{font-size:clamp(46px,7vw,96px);margin-top:18px}
 #intro h1 small{display:block;font-size:.42em;color:var(--teal);margin-top:10px}
 #intro p.t{font-size:18px;color:rgba(243,247,244,.9);margin:18px 0 0;max-width:52ch}
-#intro .go{display:inline-flex;align-items:center;gap:10px;min-height:50px;margin-top:26px;padding:0 24px;border-radius:999px;border:0;background:var(--ink);color:#0b0c10;font:800 16px 'Nunito Sans',sans-serif;cursor:pointer}
+#intro .go{display:inline-flex;align-items:center;gap:10px;min-height:50px;margin-top:26px;padding:0 24px;border-radius:999px;border:0;background:var(--ink);color:#0b0c10;font:800 16px 'Montserrat',sans-serif;cursor:pointer}
 #intro .go:hover{background:#fff}
 </style>
 <div id="intro">
 <div class="in">
-<p class="by">A proposal by <img src="img/vw-logo.svg" alt="VentureWeavers"> for SCAS Spaces</p>
-<h1>SCAS Spaces<small>× VentureWeavers</small></h1>
-<p class="t">Spaces and community at the centre, with education, media, support, capital, intelligence and one platform built around them. Explore each section, step inside to see its key activities, then see how it all connects.</p>
+<p class="by">A proposal by VentureWeavers for SCAS Spaces</p>
+<h1>A living community, <b>in the space you’ve designed.</b></h1>
+<p class="t">We don’t change the building or its districts. VentureWeavers adds a community programme in every district SCAS has designed, and a digital experience that connects members to all of it.</p>
+<ul class="keep2"><li><b>Stays as SCAS designed it</b><span>The building, its districts, furniture and fit-out, and SCAS’s brand and team</span></li><li><b>VentureWeavers adds</b><span>The community, five pillars of activity and one platform in SCAS’s brand</span></li></ul>
 <button class="go" id="enter">Enter the building <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-<p class="fine">Draft for discussion. Concept visuals, AI-generated.</p>
+<p class="fine">Draft for discussion. Building visuals are AI-generated concepts; district interiors are SCAS’s own renders.</p>
 </div>
 </div>
 
 <script>
 {
-const Z=[
-{id:'community',img:'heart',name:'Community',zone:'Community facilities and activities',pillar:'Space & community',c:'--com',f:[50,83],i:[45,78],
+const PZ=[
+{id:'community',img:'heart',name:'Community',zone:'City Center and Welcoming Space',pillar:'Space & community',c:'--com',f:[50,83],i:[45,78],
  line:'Shared facilities and a weekly rhythm that bring members together.',
  lead:'The community at the centre: shared facilities and a programme of activities that bring members together, help them meet the right people and keep them coming back.',
  who:['Founders and teams','Investors','Mentors and experts','Corporates','Students and newcomers'],
@@ -266,7 +268,7 @@ const Z=[
  acts:[['Membership','Tiers for founders, teams, investors and mentors, each with clear benefits and community access.'],['Community rituals','A weekly rhythm: founder breakfasts, open office hours, socials and monthly member showcases.'],['Communities','Groups by sector, role, interest or programme alumni, each with a named host and its own calendar.'],['Discussions','Open conversations on members’ real questions, from hiring to fundraising, with AI catch-ups on long threads.'],['Events and showcases','Launches, demo days, member showcases and celebrations in the shared areas.'],['Networking and introductions','AI suggests who to meet and why; members decide who to contact, and hosts follow up.']],
  feat:[['Communities','Join or start a group, with its own feed, members and events'],['Discussions','Threads on real questions, with AI summaries'],['Networking','Who to meet and why, with a drafted intro you can edit'],['Events and RSVPs','The week’s programme, reminders and check-in'],['Member directory','Find people by sector, role, stage and interest']],
  shots:[['communities','Communities: groups by sector, role, place or interest'],['networking','Networking: AI suggests who to meet, and why']]},
-{id:'spaces',img:'space',name:'Spaces',zone:'Co-working, offices and meeting rooms',pillar:'Space & community',c:'--spc',f:[29,34],i:[36,27],
+{id:'spaces',img:'space',name:'Spaces',zone:'SCAS’s desks, offices and rooms',pillar:'Space & community',c:'--spc',f:[29,34],i:[36,27],
  line:'Desks, offices and rooms, all under one membership.',
  lead:'The workspace members come for: flexible desks, private offices and rooms to meet and host, booked, paid and managed through one membership.',
  who:['Founders and freelancers','Startups and growing teams','Corporate project teams','Visiting investors and partners'],
@@ -275,7 +277,7 @@ const Z=[
  acts:[['Co-working','Hot desks and dedicated desks, by the day or the month, with flex-day bundles.'],['Private offices','Team offices on flexible terms, with room to grow as the team does.'],['Meeting rooms','Rooms booked by the hour, with screens and video conferencing.'],['Event halls','Halls for launches, workshops and community nights, with setup support.'],['Focus rooms and booths','Quiet rooms and phone booths for calls and deep work.'],['Member services','Reception, guest passes, mail, lockers, printing and IT support.']],
  feat:[['Seat booking on a live floor plan','Pick a desk, with an AI smart pick based on habits'],['Room booking','Availability by hour, paid from plan credits or card'],['Offices and halls','Browse, request a viewing or plan an event with AI'],['Plans and credits','Flex days, room credits and upgrades in one view'],['Invoices and payments','Every booking and plan billed in one place']],
  shots:[['space-cowork','Co-working: book a seat on the floor plan'],['space-offices','Private offices: browse and reserve'],['space-rooms','Meeting rooms: find a free slot and book']]},
-{id:'education',img:'education',name:'Education',zone:'Learning rooms',pillar:'Education',c:'--edu',f:[29,49],i:[36,42],
+{id:'education',img:'education',name:'Education',zone:'University District',pillar:'Education',c:'--edu',f:[29,49],i:[36,42],
  line:'Practical learning, taught from every side of the table.',
  lead:'Practical, dynamic learning by The Venture School, shaped for the members of the space and taught by people who have done the work.',
  who:['Founders','Angels and investors','Corporate teams','Professionals and students','Mentors who teach','Ecosystem newcomers'],
@@ -284,7 +286,7 @@ const Z=[
  acts:[['VentureWeavers original programmes','Designed and taught by The Venture School, including TVAC, The Venture Asset Class, and programmes for founders, investors and mentors.'],['Curated partner programmes','Proven programmes from universities, business schools and training partners, selected and quality-checked for the community.'],['Founder bootcamps','Cohorts that take founders from idea to investment-ready.'],['Corporate programmes','Venture and innovation skills for the teams of resident and partner companies.'],['Masterclasses and workshops','One topic per session, taught from every side of the table by practitioners.'],['Newcomer and career tracks','For people new to venture and professionals moving into it, finding their role.'],['AI classroom','An AI tutor, transcripts, summaries and quizzes between sessions.']],
  feat:[['Programme marketplace','Programmes, masterclasses and courses, with AI picks for each member'],['Book and pay','Seats, cohorts and payment in a few taps'],['My classroom','Lessons, live sessions, assignments and a study plan'],['AI tutor','Answers on the material, summaries and quizzes'],['Educator studio','For mentors and partners who teach in the space']],
  shots:[['edu-market','Marketplace: programmes picked for each member'],['edu-classroom','My classroom: lessons, live sessions and a study plan']]},
-{id:'support',img:'support',name:'Support',zone:'Mentor and expert rooms',pillar:'Support',c:'--sup',f:[71,49],i:[67,42],
+{id:'support',img:'support',name:'Support',zone:'Business District and Welcoming Space',pillar:'Support',c:'--sup',f:[71,49],i:[67,42],
  line:'The right mentor, expert or provider, in the building.',
  lead:'Curated access to mentors, experts and service providers, matched to each member’s need and tracked from request to answer.',
  who:['Founders and startups','Growing SMEs','Resident teams','Programme cohorts'],
@@ -293,7 +295,7 @@ const Z=[
  acts:[['Mentorship','Mentors matched by sector, stage and challenge, for single sessions or packages.'],['Expert office hours','Weekly slots with legal, finance, product and growth experts.'],['Service providers','Vetted providers with member benefits, from accounting to design.'],['Fractional leadership','Hands-on partners working inside ventures, through BRICKR.'],['Clinics','Short group sessions on common problems, such as cap tables or pricing.'],['Venture reviews','A structured check-up of a venture that ends with a clear plan.']],
  feat:[['AI match','Describe the challenge; get the right mentors and experts'],['Profiles and ratings','Experience, reviews, languages and rates'],['Book and pay','Sessions and packages in one flow'],['Engagement workspace','Notes, actions, files and transcripts for every engagement'],['Expert studio','For mentors and providers to manage their work']],
  shots:[['support-experts','Experts and mentors: matched to the challenge'],['support-services','My services: every engagement, its sessions and actions']]},
-{id:'media',img:'media',name:'Media & outreach',zone:'Event hall and studio',pillar:'Media & outreach',c:'--med',f:[29,64],i:[36,57],
+{id:'media',img:'media',name:'Media & outreach',zone:'City Center',pillar:'Media & outreach',c:'--med',f:[29,64],i:[36,57],
  line:'Building momentum through content, events and a recognised brand.',
  lead:'Building momentum for the space and its members through content, events and a recognised brand, so talent, capital and partners come to it.',
  who:['Members with stories to tell','The wider ecosystem','Partners and sponsors','Talent the space wants to attract'],
@@ -302,7 +304,7 @@ const Z=[
  acts:[['Live shows','Interactive formats on real venture stories, with live questions and polls from the room.'],['Flagship events','Demo days, summits and the space’s annual gathering.'],['Episodes and reels','Long-form episodes and short clips for social channels.'],['Content studio','A studio members can book for podcasts and video.'],['Member stories','Members’ news and milestones, shared on the space’s channels.'],['Newsletter','A regular update on the community, programmes and calls.']],
  feat:[['Shows and tickets','Upcoming shows, seats and reminders'],['Live mode','Questions, polls and reactions from the phone during a show'],['Digital creations','Episodes, podcasts and shorts with transcripts'],['Articles','Stories from the community and its members'],['Share your news','Members submit milestones for the newsletter and channels']],
  shots:[['media-shows','Live shows: seats, live mode and recordings'],['media-digital','Digital creations: episodes, podcasts and shorts']]},
-{id:'intelligence',img:'intelligence',name:'Intelligence',zone:'Insight lab',pillar:'Intelligence',c:'--int',f:[71,64],i:[66,57],
+{id:'intelligence',img:'intelligence',name:'Intelligence',zone:'University District and Neighborhood',pillar:'Intelligence',c:'--int',f:[71,64],i:[66,57],
  line:'The market, the community and the impact, in one view.',
  lead:'Market intelligence for members, and proof of impact for the space: tracking the market, mapping the community and showing what works.',
  who:['Founders','Investors','The space’s team','Partners and sponsors'],
@@ -311,7 +313,7 @@ const Z=[
  acts:[['AI market news','Daily stories from hundreds of sources, with why each one matters to the member.'],['Community map','Every member, team and partner in the space, searchable by sector and stage.'],['Sector studies','Deep dives on the sectors that matter most to the community.'],['Quarterly reports','What happened, what works and what’s next, for members and partners.'],['Custom reports','Research on request, scoped with AI and delivered with Q&A.'],['Impact tracking','Members, ventures, jobs and capital raised, tracked over time.']],
  feat:[['Personal market news','A daily brief filtered for each member'],['Reports with AI Q&A','Ask questions of any report'],['Weekly newsletter','An automated, personal market update'],['Custom reports','Scope research with AI, confirmed by an analyst'],['Impact dashboard','For the space’s team and partners']],
  shots:[['intel-news','Market news: a daily brief with why it matters'],['intel-reports','Reports: quarterly studies with AI Q&A']]},
-{id:'capital',img:'capital',name:'Capital',zone:'Investor lounge and pitch room',pillar:'Capital',c:'--cap',f:[71,34],i:[65,27],
+{id:'capital',img:'capital',name:'Capital',zone:'Business District',pillar:'Capital',c:'--cap',f:[71,34],i:[65,27],
  line:'Where ready ventures meet the right investors.',
  lead:'Connecting investment-ready members with the right capital, and growing a new generation of local investors.',
  who:['Founders raising','Angels and new investors','Funds and corporate VCs','Family offices'],
@@ -320,7 +322,7 @@ const Z=[
  acts:[['Investor network','Angels, VCs, CVCs and family offices who know the space and its members.'],['Investor office hours','Regular slots where members meet investors one to one.'],['Readiness reviews','Deck, model, data room, valuation and terms checked before a raise.'],['Deal rooms','Secure document sharing and Q&A between founders and investors.'],['Pitch nights','Curated pitches to matched investors, held in the event hall.'],['Angel circles','Local angels learning and investing together.']],
  feat:[['Investor-readiness check','AI reviews the deck, model and metrics and says what to fix first'],['Member updates','Who is raising, closing and building'],['Investment news','Rounds, funds and exits, with what each means'],['Deal rooms','Secure sharing and Q&A'],['Investor profiles','Thesis, stage and sectors, with meeting requests']],
  shots:[['capital-readiness','Investor-readiness check: what to fix before a raise'],['capital-updates','Member updates: who is raising and closing']]},
-{id:'platform',img:'facade',name:'Platform',zone:'The digital experience',pillar:'Digital experience',c:'--teal',f:[50,44],i:[50,36],
+{id:'platform',img:'facade',name:'Platform',zone:'Across every district',pillar:'Digital experience',c:'--teal',f:[50,44],i:[50,36],
  line:'One app for members, one console for the team, AI for the routine.',
  lead:'The digital experience that connects every part of the space: one account for members, one console for the team, and AI agents that take the routine work.',
  tabs:[
@@ -333,19 +335,66 @@ const Z=[
  ['AI agents',`<ul class="items"><li><b>Concierge</b><span>Answers members, finds things, books and enrols once they confirm</span></li><li><b>Matching</b><span>Suggests people, mentors, experts and investors to meet</span></li><li><b>AI tutor</b><span>Explains lessons, quizzes learners and gives feedback</span></li><li><b>Writing assistant</b><span>Drafts posts, intros and summaries for members to edit</span></li><li><b>Operations</b><span>Reminders, payment follow-ups and the news pipeline</span></li><li><b>Reporting</b><span>The morning briefing and the weekly report</span></li></ul>
  <p class="rule">Agents work within limits set by the team. Anything that moves money, changes a member’s rights or publishes content waits for a person.</p>`,['ai','admin-agents']]]}
 ];
+
+const DZ=[
+{id:'welcome',kind:'d',img:'scas/welcome-1',name:'Welcoming Space',zone:'Reception and lounge',pillar:'SCAS district',c:'--d1',f:[33,79],i:[33,78],pl:['com','sup','med'],
+ line:'The front door of the community.',
+ scas:'The design offers a spacious work environment with ergonomic seating, creating an ideal atmosphere for collaboration and focus.',
+ lead:'Every member and guest is welcomed into the community here, and anyone can ask for what they need.',
+ kept:['The reception desk, lounge seating and work tables','How SCAS’s team runs front of house'],
+ acts:[['com','Welcome and onboarding','A community host meets each new member, learns what they are working on and introduces them to the right people in their first week.'],['com','Check-in for members and guests','QR check-in in the app, guest invites and day passes, with the host told when a guest arrives.'],['sup','Community concierge','One place to ask for a mentor, an expert or a service, followed up until the member has an answer.'],['med','What’s on this week','The week’s programme across every district, on screen in the space and in the app.']],
+ feat:[['Check-in and guests','QR check-in, guest invites and day passes'],['My space','The week ahead, bookings, learning and services in one view'],['Ask AI','An assistant that answers and books once the member confirms']],
+ shots:[['app-myspace','My space: learning, bookings, services and the assistant'],['me-overview','My space: the week ahead, with an AI brief'],['ai','Ask AI: books a desk once the member confirms']]},
+{id:'city',kind:'d',img:'scas/city-1',name:'City Center',zone:'Lounges, bar and window seats · The Brew Spot',pillar:'SCAS district',c:'--d2',f:[67,79],i:[60,78],pl:['com','med'],
+ line:'The social heart, with a weekly rhythm.',
+ scas:'A social hub that is the heart of the community: a centralised connection point that draws people in, where they can build bonds and trust.',
+ lead:'The lounges, bar and window seats become the place members meet, celebrate and get introduced, every week of the year.',
+ kept:['The lounge, bar and window seating','The Brew Spot and its operator'],
+ acts:[['com','Weekly rituals','Founder breakfasts at the Brew Spot, open office hours, socials and a monthly member showcase.'],['com','Communities with hosts','Groups by sector, role or interest meet in the lounges, each with a named host and its own calendar.'],['com','Introductions','AI suggests who should meet and why; hosts make the introduction over coffee.'],['med','Talks and live shows','Fireside chats and live shows on real venture stories, with questions and polls from members’ phones.'],['med','Member stories','Launches and milestones celebrated in the space and shared on SCAS’s channels.']],
+ feat:[['Communities','Join a group, with its own feed, members and events'],['Discussions','Threads on real questions, with AI summaries'],['Networking','Who to meet and why, with an intro the member can edit'],['Events and live mode','RSVPs, reminders, check-in, and live questions and polls']],
+ shots:[['app-community','Space & community: communities, discussions and networking'],['networking','Networking: AI suggests who to meet, and why'],['media-shows','Live shows: seats, live mode and recordings']]},
+{id:'business',kind:'d',img:'scas/business-1',name:'Business District',zone:'Board room and meeting rooms',pillar:'SCAS district',c:'--d3',f:[71,49],i:[67,42],pl:['cap','sup'],
+ line:'Where members meet investors, experts and partners.',
+ scas:'A range of shared spaces where people come together to meet, share, brainstorm and collaborate: an environment that sparks creativity and innovation.',
+ lead:'The board room and meeting rooms host the conversations that move ventures forward, booked through the app.',
+ kept:['The board room, meeting rooms and huddle rooms','How rooms are allocated and priced'],
+ acts:[['cap','Investor office hours','Regular one-to-one slots with angels, funds and corporate investors.'],['cap','Readiness reviews and pitch practice','Deck, model, data room and terms checked before a raise, then rehearsed with feedback.'],['cap','Angel circles','Local angels learning and investing together, hosted in the board room.'],['sup','Expert office hours','Weekly slots with legal, finance, product and growth experts.'],['sup','Mentorship and clinics','Matched mentors, and short group clinics on common problems such as pricing or cap tables.']],
+ feat:[['Room booking','Availability by the hour, paid from plan credits or card'],['AI match','Describe the challenge; get the right mentors and experts'],['Investor-readiness check','AI reviews the deck and model and says what to fix first'],['Deal rooms','Secure document sharing and Q&A with investors']],
+ shots:[['space-rooms','Meeting rooms: find a free slot and book'],['support-experts','Experts and mentors: matched to the challenge'],['capital-readiness','Investor-readiness check: what to fix before a raise']]},
+{id:'university',kind:'d',img:'scas/uni-2',name:'University District',zone:'Collaboration area and team tables',pillar:'SCAS district',c:'--d4',f:[29,49],i:[36,42],pl:['edu','int'],
+ line:'Where members learn, together and on their own.',
+ scas:'A communal area dedicated to individual and group learning that supports both structured and informal experiences: places to foster a culture of lifelong learning.',
+ lead:'The collaboration area and team tables carry a full learning calendar, from short workshops to cohort programmes.',
+ kept:['The collaboration area, team tables and focus booths','The furniture and how it can be rearranged'],
+ acts:[['edu','VentureWeavers original programmes','Designed and taught by The Venture School, including TVAC, The Venture Asset Class, and programmes for founders, investors and mentors.'],['edu','Curated partner programmes','Proven programmes from universities, business schools and training partners, selected and quality-checked for the community.'],['edu','Masterclasses and workshops','One topic per session, taught by practitioners from every side of the table.'],['edu','Cohorts and study groups','Cohorts work through programmes together at the team tables, with an AI tutor between sessions.'],['int','Insight briefings','Market news, sector studies and quarterly reports, presented and discussed with members.']],
+ feat:[['Programme marketplace','Programmes, masterclasses and courses, with picks for each member'],['My classroom','Lessons, live sessions, assignments and a study plan'],['AI tutor','Answers on the material, summaries and quizzes'],['Reports with AI Q&A','Ask questions of any report']],
+ shots:[['edu-market','Marketplace: programmes picked for each member'],['edu-classroom','My classroom: lessons, live sessions and a study plan'],['intel-reports','Reports: quarterly studies with AI Q&A']]},
+{id:'neighborhood',kind:'d',img:'scas/neigh-1',name:'Neighborhood',zone:'Open offices',pillar:'SCAS district',c:'--d5',f:[29,34],i:[36,27],pl:['spc','com','int'],
+ line:'A home base that belongs to a community.',
+ scas:'A home base for individuals and teams: a place where the heads-down work gets done and teams stay connected.',
+ lead:'Desks and team areas stay as they are. Members who sit here become part of a community, and SCAS sees how it is used.',
+ kept:['The open-office layout and desks','SCAS’s memberships and pricing'],
+ acts:[['spc','Memberships as SCAS offers them','Hot desks, dedicated desks and team areas, with community access included in every plan.'],['com','Team neighbourhoods','Resident teams get a host and their own channel, and meet the teams around them.'],['com','Peer help','Members ask and answer real questions in discussions, from hiring to fundraising.'],['int','Community map','Every member and team, searchable by sector, stage and skills.'],['int','Insight for SCAS','Active members, desk use and renewals, tracked over time in one dashboard.']],
+ feat:[['Seat booking on the floor plan','Pick a desk, with a smart pick based on habits'],['Plans and credits','Flex days, room credits and upgrades in one view'],['Member directory','Find people by sector, role, stage and interest'],['Analytics for SCAS','Ask in plain words; every number links to its source']],
+ shots:[['space-cowork','Co-working: book a seat on the floor plan'],['me-bookings','Bookings: desks, rooms and events'],['admin-analytics','Analytics: ask in plain words']]}
+];
+const PK={com:['Community','--com'],spc:['Spaces','--spc'],edu:['Education','--edu'],sup:['Support','--sup'],med:['Media & outreach','--med'],cap:['Capital','--cap'],int:['Intelligence','--int']};
+const WHERE={community:['city','welcome','neighborhood'],spaces:['neighborhood','business'],education:['university'],support:['business','welcome'],media:['city','welcome'],intelligence:['university','neighborhood'],capital:['business'],platform:['welcome','city','business','university','neighborhood']};
+let Z=PZ;
 const SHOT={'app-community':'Space & community: communities, discussions, networking and the space','space-cowork':'The space: book a desk on the floor plan','space-offices':'The space: private offices','space-rooms':'The space: meeting rooms by the hour','space-halls':'The space: event halls, with an AI event planner','app-myspace':'My space: learning, bookings, services and the assistant in one place','me-overview':'My space: the week ahead, with an AI brief','me-bookings':'Bookings: desks, rooms and events, with usage insights','admin-overview':'Admin overview: a morning briefing and decisions waiting','admin-analytics':'Analytics: ask in plain words','ai':'Ask AI: books a desk once the member confirms','admin-agents':'AI agents: what each does and what waits for approval'};
 const C=[
-{id:'model',t:'The model',h:`<h2>VentureWeavers turns a space into a venture community.</h2>
-<p class="lead">The space provides the place and its members. VentureWeavers adds what makes people stay and grow: a community at the centre, five pillars delivered inside the space, and one platform that connects it all.</p>
+{id:'model',t:'The model',h:`<h2>A community over the space SCAS has designed.</h2>
+<p class="lead">SCAS has designed a community-based workplace with five districts. VentureWeavers doesn’t change the building, the layout or the fit-out. We bring the people, the programme and the platform that make those districts come alive.</p>
 <h4>Three layers</h4>
-<ol class="steps"><li><div><b>Spaces and community at the centre</b><span>The workspace members pay for, and the community and activities that bring them together.</span></div></li><li><div><b>Five pillars inside the space</b><span>Education, media &amp; outreach, support, capital and intelligence, sized to what the members need.</span></div></li><li><div><b>One platform</b><span>A member app, an admin console and AI agents, in the space’s brand.</span></div></li></ol>
-<div class="core">Spaces &amp; community<small>The centre</small></div>
-<div class="ring"><div style="--c:var(--edu)">Education</div><div style="--c:var(--med)">Media &amp; outreach</div><div style="--c:var(--sup)">Support</div><div style="--c:var(--cap)">Capital</div><div style="--c:var(--int)">Intelligence</div></div>
-<h4>How each pillar is delivered</h4><ul class="items"><li><b>VentureWeavers originals</b><span>Programmes, shows and services we design and run, such as TVAC and BRICKR</span></li><li><b>Curated partners</b><span>Proven programmes and services from partners, selected for the community</span></li><li><b>Vetted network</b><span>Mentors, experts, providers and investors who are checked and rated by members</span></li><li><b>The space’s own team</b><span>Hosts and operations, supported by the platform and its agents</span></li></ul>
-<h4>Built on SCAS, ready for any space</h4><p class="b">Co-working and flexible offices, business centres, corporate campuses, university spaces, mixed-use developments, hubs and innovation centres.</p>`},
+<ol class="steps"><li><div><b>The space, as SCAS designed it</b><span>Welcoming Space, City Center, Business District, University District and Neighborhood, exactly as they are.</span></div></li><li><div><b>The community and its pillars</b><span>Community at the centre, with education, media &amp; outreach, support, capital and intelligence, each placed in the district designed for it.</span></div></li><li><div><b>One platform</b><span>A member app, an admin console and AI agents, in SCAS’s brand.</span></div></li></ol>
+<div class="core">SCAS’s five districts<small>The space, unchanged</small></div>
+<div class="ring"><div style="--c:var(--com)">Community</div><div style="--c:var(--edu)">Education</div><div style="--c:var(--med)">Media &amp; outreach</div><div style="--c:var(--sup)">Support</div><div style="--c:var(--cap)">Capital</div><div style="--c:var(--int)">Intelligence</div></div>
+<h4>How each pillar is delivered</h4><ul class="items"><li><b>VentureWeavers originals</b><span>Programmes, shows and services we design and run, such as TVAC and BRICKR</span></li><li><b>Curated partners</b><span>Proven programmes and services from partners, selected for the community</span></li><li><b>Vetted network</b><span>Mentors, experts, providers and investors who are checked and rated by members</span></li><li><b>SCAS’s own team</b><span>Front of house and operations, supported by the platform and its agents</span></li></ul>
+<h4>Ready for any SCAS space</h4><p class="b">The same layer fits any space SCAS designs, because it works with the districts as they are. Nothing in the model needs a change to the building.</p>`},
 {id:'how',t:'How it works',h:`<h2>SCAS keeps the space. We run the community layer with it.</h2>
-<h4>SCAS brings</h4><ul class="ticks"><li>The space, its facilities and its design</li><li>The SCAS brand and member base</li><li>The front-of-house and operations team</li></ul>
+<h4>SCAS brings</h4><ul class="ticks"><li>The space, its districts and its design</li><li>The SCAS brand and member base</li><li>The front-of-house and operations team</li></ul>
 <h4>VentureWeavers brings</h4><ul class="ticks"><li>Community design and a weekly programme</li><li>Education, media, support, capital and intelligence, shaped for SCAS</li><li>The member app, admin console and AI agents</li><li>Reports on activity, members and impact</li></ul>
+<p class="rule"><b>No fit-out changes.</b> Every activity uses a district as SCAS designed it; furniture that already moves is set up for each session and put back after.</p>
 <h4>Four steps</h4><ol class="steps"><li><div><b>Map the community</b><span>Who works at SCAS, who it wants to attract, what they need.</span></div></li><li><div><b>Design the programme</b><span>A weekly calendar for every section and the partners to bring in.</span></div></li><li><div><b>Launch in SCAS’s brand</b><span>App, check-in and bookings live; first events and programmes open.</span></div></li><li><div><b>Run, measure, grow</b><span>Monthly reports, new programmes where demand is.</span></div></li></ol>`},
 {id:'pilot',t:'Pilot',h:`<h2>Start with one quarter.</h2>
 <p class="lead">A pilot proves the model at SCAS before it grows.</p>
@@ -360,28 +409,38 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const col=v=>getComputedStyle(R).getPropertyValue(v).trim();
 let inside=false,cur=-1,ab=0;
 const pos=z=>inside?z.i:z.f;
-$('pins').innerHTML=Z.map((z,k)=>`<button class="pin" data-k="${k}" style="--c:var(${z.c})" aria-label="${esc(z.name)}: ${esc(z.zone)}"><b><i></i>${esc(z.name)}</b><span></span><em></em></button>`).join('');
-$('dock').innerHTML=Z.map((z,k)=>`<button data-k="${k}" style="--c:var(${z.c})"><i></i>${esc(z.name)}</button>`).join('');
-const pins=[...document.querySelectorAll('.pin')];
+let pins=[];
+function build(){
+ $('pins').innerHTML=Z.map((z,k)=>`<button class="pin${z.kind?' dz':''}" data-k="${k}" style="--c:var(${z.c})" aria-label="${esc(z.name)}: ${esc(z.zone)}"><b><i></i>${esc(z.name)}${z.kind?'.':''}</b><span></span><em></em></button>`).join('');
+ $('dock').innerHTML=Z.map((z,k)=>`<button data-k="${k}" style="--c:var(${z.c})"><i></i>${esc(z.name)}</button>`).join('');
+ pins=[...document.querySelectorAll('.pin')];
+ pins.forEach(p=>{p.addEventListener('mouseenter',()=>showCard(+p.dataset.k,p));p.addEventListener('mouseleave',()=>card.classList.remove('show'));p.addEventListener('focus',()=>showCard(+p.dataset.k,p));p.addEventListener('blur',()=>card.classList.remove('show'))});
+}
 function place(){
  pins.forEach((p,k)=>{const [x,y]=pos(Z[k]);p.style.setProperty('--x',x+'%');p.style.setProperty('--y',y+'%')});
- const h=pos(Z[0]);
- $('arcs').innerHTML=Z.slice(1).map((z,k)=>{const [x,y]=pos(z),mx=(h[0]+x)/2,my=Math.min(h[1],y)-10,d=`M${h[0]} ${h[1]} Q${mx} ${my} ${x} ${y}`,c=col(z.c);return `<path class="g" d="${d}" stroke="${c}"/><path class="k" d="${d}" stroke="${c}"/><circle r=".5" fill="#fff"><animateMotion dur="${3+k*.4}s" repeatCount="indefinite" path="${d}"/></circle>`}).join('');
+ const hk=Z===PZ?0:1,h=pos(Z[hk]);
+ $('arcs').innerHTML=Z.filter((_,k)=>k!==hk).map((z,k)=>{const [x,y]=pos(z),mx=(h[0]+x)/2,my=Math.min(h[1],y)-10,d=`M${h[0]} ${h[1]} Q${mx} ${my} ${x} ${y}`,c=col(z.c);return `<path class="g" d="${d}" stroke="${c}"/><path class="k" d="${d}" stroke="${c}"/><circle r=".5" fill="#fff"><animateMotion dur="${3+k*.4}s" repeatCount="indefinite" path="${d}"/></circle>`}).join('');
 }
-place();
 const card=$('card'),fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
 function showCard(k,el){
  if(!fine||B.classList.contains('m-zone'))return;const z=Z[k];card.style.setProperty('--c',`var(${z.c})`);
- card.innerHTML=`<figure><img src="img/${z.img}.jpg" alt=""></figure><p class="eb"><i></i>${esc(z.pillar)}</p><h3>${esc(z.name)}</h3><p>${esc(z.line)}</p><p class="hint">Click to step inside →</p>`;
+ card.innerHTML=`<figure><img src="img/${z.img}.jpg" alt=""></figure><p class="eb"><i></i>${esc(z.kind?'SCAS district':z.pillar)}</p><h3>${esc(z.name)}</h3><p>${esc(z.line)}</p><p class="hint">Click to step inside →</p>`;
  const r=el.getBoundingClientRect();let x=r.right+16,y=r.top-10;
  if(x+330>innerWidth)x=r.left-336;y=Math.max(76,Math.min(y,innerHeight-380));
  card.style.left=x+'px';card.style.top=y+'px';card.classList.add('show');
 }
-pins.forEach(p=>{p.addEventListener('mouseenter',()=>showCard(+p.dataset.k,p));p.addEventListener('mouseleave',()=>card.classList.remove('show'));p.addEventListener('focus',()=>showCard(+p.dataset.k,p));p.addEventListener('blur',()=>card.classList.remove('show'))});
+build();place();
+const tagOf=k=>`<span class="tg" style="--c:var(${PK[k][1]})">${esc(PK[k][0])}</span>`;
 function tabsFor(z){
- if(z.tabs)return z.tabs.map(t=>[t[0],t[1]+(t[2]?shots(t[2].map(id=>[id,SHOT[id]])):'')]);
+ if(z.kind)return [
+ ['Overview',`<h4>As SCAS designed it</h4><p class="quote">${esc(z.scas)}</p><h4>Stays as it is</h4><ul class="ticks same">${z.kept.map(m=>`<li>${esc(m)}</li>`).join('')}</ul><h4>What we add here</h4><p class="lead" style="margin-top:0">${esc(z.lead)}</p><div class="chips tags">${z.pl.map(tagOf).join('')}</div><p class="rule"><b>No changes to the space.</b> The community layer uses this district as designed. We add people, programme and the platform.</p>`],
+ ['Activities',`<ul class="acts">${z.acts.map((m,j)=>`<li><i>${j+1}</i><div><b>${esc(m[1])}</b>${tagOf(m[0])}<span>${esc(m[2])}</span></div></li>`).join('')}</ul>`],
+ ['On the platform',`<ul class="items">${z.feat.map(m=>`<li><b>${esc(m[0])}</b><span>${esc(m[1])}</span></li>`).join('')}</ul>${shots(z.shots)}`]];
+ const wh=(WHERE[z.id]||[]).map(id=>DZ.find(d=>d.id===id)).filter(Boolean);
+ const whHtml=wh.length?`<h4>Where it happens</h4><div class="chips">${wh.map(d=>`<span><i style="background:var(${d.c})"></i>${esc(d.name)}</span>`).join('')}</div>`:'';
+ if(z.tabs)return z.tabs.map((t,ti)=>ti===0?[t[0],whHtml+t[1]+(t[2]?shots(t[2].map(id=>[id,SHOT[id]])):'')]:t).map(t=>[t[0],t[1]+(t[2]?shots(t[2].map(id=>[id,SHOT[id]])):'')]);
  return [
- ['Overview',`<p class="lead" style="margin-top:0">${esc(z.lead)}</p><h4>Who it’s for</h4><div class="chips">${z.who.map(w=>`<span>${esc(w)}</span>`).join('')}</div><h4>The value it creates</h4><ul class="ticks">${z.value.map(m=>`<li>${esc(m)}</li>`).join('')}</ul><h4>How we measure it</h4><ul class="ticks">${z.kpi.map(m=>`<li>${esc(m)}</li>`).join('')}</ul>`],
+ ['Overview',`<p class="lead" style="margin-top:0">${esc(z.lead)}</p>${whHtml}<h4>Who it’s for</h4><div class="chips">${z.who.map(w=>`<span>${esc(w)}</span>`).join('')}</div><h4>The value it creates</h4><ul class="ticks">${z.value.map(m=>`<li>${esc(m)}</li>`).join('')}</ul><h4>How we measure it</h4><ul class="ticks">${z.kpi.map(m=>`<li>${esc(m)}</li>`).join('')}</ul>`],
  ['Key activities',`<ul class="acts">${z.acts.map((m,j)=>`<li><i>${j+1}</i><div><b>${esc(m[0])}</b><span>${esc(m[1])}</span></div></li>`).join('')}</ul>`],
  ['On the platform',`<ul class="items">${z.feat.map(m=>`<li><b>${esc(m[0])}</b><span>${esc(m[1])}</span></li>`).join('')}</ul>${shots(z.shots)}`]];
 }
@@ -396,7 +455,7 @@ function ptab(j){
 function fill(k){
  const z=Z[k],n=Z[(k+1)%Z.length];
  $('panel').style.setProperty('--c',`var(${z.c})`);$('ztag').textContent=z.zone;
- $('ph').innerHTML=`<p class="eb"><i></i>${esc(z.pillar)}</p><h2>${esc(z.name)}<small>${esc(z.zone)}</small></h2>`;
+ $('ph').innerHTML=`<p class="eb"><i></i>${esc(z.kind?'SCAS district · as designed':'Community pillar · '+z.pillar)}</p><h2>${esc(z.name)}<small>${esc(z.zone)}</small></h2>`;
  TB=tabsFor(z);
  $('ptabs').innerHTML=TB.map((t,j)=>`<button role="tab" data-t="${j}">${esc(t[0])}</button>`).join('');
  ptab(0);
@@ -441,8 +500,19 @@ $('pNext').addEventListener('click',()=>go(cur+1));
 $('pPrev').addEventListener('click',()=>go(cur-1));
 $('bClose').addEventListener('click',close);
 function setConn(v){B.classList.toggle('conn',v);$('bConn').setAttribute('aria-pressed',v);try{history.replaceState(null,'','#'+(v?'model':'building'))}catch(e){}}
-$('home').addEventListener('click',()=>{close();if(B.classList.contains('conn'))setConn(false)});
-$('enter').addEventListener('click',()=>{B.classList.remove('m-intro');B.classList.add('hint');setTimeout(()=>B.classList.remove('hint'),4500);try{history.replaceState(null,'','#building')}catch(e){};setTimeout(()=>pins[0].focus({preventScroll:true}),700)});
+$('home').addEventListener('click',()=>{
+ card.classList.remove('show');$('lb').classList.remove('on');
+ if(B.classList.contains('m-zone')){B.classList.remove('m-zone');$('world').style.transform='';$('crumb').innerHTML='<span>The building</span>'}
+ if(B.classList.contains('conn'))setConn(false);
+ if(inside)setView(false);
+ B.classList.remove('hint');B.classList.add('m-intro');mid();
+ try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}
+ setTimeout(()=>$('enter').focus({preventScroll:true}),700);
+});
+$('enter').addEventListener('click',()=>{B.classList.remove('m-intro');setTimeout(peek,600);B.classList.add('hint');setTimeout(()=>B.classList.remove('hint'),4500);try{history.replaceState(null,'','#building')}catch(e){};setTimeout(()=>pins[0].focus({preventScroll:true}),700)});
+function peek(){const st=$('stage'),mx=st.scrollWidth-st.clientWidth;if(mx<20||matchMedia('(prefers-reduced-motion: reduce)').matches)return;const c=st.scrollLeft;st.scrollTo({left:0,behavior:'smooth'});setTimeout(()=>st.scrollTo({left:mx,behavior:'smooth'}),1400);setTimeout(()=>st.scrollTo({left:c,behavior:'smooth'}),3000)}
+function setLayer(d){if(B.classList.contains('m-zone'))return;card.classList.remove('show');Z=d?DZ:PZ;B.classList.toggle('lp',!d);$('lD').setAttribute('aria-pressed',d);$('lP').setAttribute('aria-pressed',!d);build();place();if(B.classList.contains('conn'))return;try{history.replaceState(null,'','#'+(d?'districts':'building'))}catch(e){}}
+$('lD').addEventListener('click',()=>setLayer(true));$('lP').addEventListener('click',()=>setLayer(false));
 function setView(v){inside=v;B.classList.toggle('inside',v);$('vFac').setAttribute('aria-pressed',!v);$('vIn').setAttribute('aria-pressed',v);place()}
 $('vFac').addEventListener('click',()=>setView(false));
 $('vIn').addEventListener('click',()=>setView(true));
@@ -458,12 +528,53 @@ document.addEventListener('keydown',e=>{
 });
 const st=$('stage'),mid=()=>{st.scrollLeft=(st.scrollWidth-st.clientWidth)/2};mid();
 addEventListener('resize',()=>{if(!B.classList.contains('m-zone'))mid()});
-const h=location.hash.slice(1),hk=Z.findIndex(z=>z.id===h);
+const h=location.hash.slice(1);if(DZ.some(z=>z.id===h)||h==='districts'){Z=DZ;B.classList.remove('lp');$('lD').setAttribute('aria-pressed',true);$('lP').setAttribute('aria-pressed',false);build();place()}const hk=Z.findIndex(z=>z.id===h);
 if(h==='model'){B.classList.remove('m-intro');setConn(true)}
 else if(hk>=0){B.classList.remove('m-intro');center(hk);setTimeout(()=>open(hk),300)}
-else if(h==='building'){B.classList.remove('m-intro')}
-setTimeout(()=>Z.forEach(z=>{const p=new Image();p.src=`img/${z.img}.jpg`}),2000);
+else if(h==='building'||h==='districts'){B.classList.remove('m-intro')}
+setTimeout(()=>PZ.concat(DZ).forEach(z=>{const p=new Image();p.src=`img/${z.img}.jpg`}),2000);
 }
 </script>
+<style>
+h1,h2,h3{font-family:'Montserrat',Arial,sans-serif;font-weight:600;letter-spacing:-.01em}
+#home .scas{height:22px;width:auto}
+#home .vw{height:12px;width:auto}
+#home .vwi{display:none;height:14px;width:auto}
+.seg .sh{display:none}
+.pin.dz b{text-transform:uppercase;letter-spacing:.06em;font-size:13px}
+.tg{display:inline-block;margin:5px 0 2px;padding:2px 9px;border-radius:999px;background:var(--c);color:#0b0c10;font-size:11.5px;font-weight:800}
+.chips .tg{background:var(--c);color:#0b0c10;border:0}
+.chips.tags .tg{margin:0;font-size:13px;padding:5px 12px}
+.chips span{display:inline-flex;align-items:center;gap:7px}
+.chips span i{width:8px;height:8px;border-radius:50%;display:inline-block}
+.quote{margin:0;font-style:italic;font-size:15.5px;color:rgba(243,247,244,.9);border-left:3px solid var(--c);padding:2px 0 2px 14px}
+.ticks.same li::before{background:rgba(243,247,244,.5)}
+.rule b{color:var(--ink)}
+#intro .by{color:var(--mut);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase}
+#intro h1{font-size:clamp(34px,4.2vw,60px);font-weight:500;line-height:1.06;margin-top:16px;max-width:15ch}
+#intro h1 b{font-weight:700;display:block;color:var(--teal)}
+.keep2{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:600px}
+.keep2 li{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:12px 14px;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.keep2 b{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+.keep2 li:last-child b{color:var(--teal)}
+.keep2 span{display:block;font-size:13.5px;color:rgba(243,247,244,.88);margin-top:4px;line-height:1.4}
+@media(max-width:900px){.seg .ln{display:none}.seg .sh{display:inline}.vseg{display:none}}
+@media(max-width:700px){
+ #top{gap:8px}
+ #home{gap:7px}
+ #home .scas{height:16px}
+ #home .vw{display:none}
+ #home .vwi{display:block;height:12px}
+ #acts{gap:6px}
+ #acts .seg:not(.vseg){position:fixed;left:50%;top:max(70px,calc(env(safe-area-inset-top) + 62px));transform:translateX(-50%)}
+ body.m-intro #acts .seg,body.m-zone #acts .seg{display:none}
+ .seg button{padding:0 16px;min-height:34px}
+ .tbtn{min-height:40px;padding:8px 11px}
+ .keep2{grid-template-columns:1fr}
+ #intro h1{font-size:34px}
+}
+@media(max-width:700px){#intro p.t{font-size:15.5px;margin-top:12px}.keep2{margin-top:14px}.keep2 span{font-size:13px}#intro .go{margin-top:18px}}
+
+</style>
 </body>
 </html>
